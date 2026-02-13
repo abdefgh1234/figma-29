@@ -1,0 +1,38 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 100px;
+    h4{
+        font-family: "Bebas Neue";
+        color: #FFFFFF;
+font-weight: 500;
+font-style: Bold;
+font-size: 40px;
+line-height: 40px;
+letter-spacing: 0%;
+vertical-align: middle;
+
+    }
+    .links{
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        a{
+            font-family: "DM Sans";
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 27.75px;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: capitalize;
+text-decoration: none;
+color: #FFFFFF;
+display: flex;
+align-items: center;
+gap: 10px;
+        }
+
+    }
+}
